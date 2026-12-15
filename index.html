@@ -4,9 +4,196 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">C</span>
+        <span class="logo-text">
+          <span class="logo-title">COFFEE CORNER</span>
+          <span class="logo-tagline">KOFFIE &bull; GEBAK &bull; ONTMOETEN</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu openen" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="mainNav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#over-ons" class="nav-link">Over ons</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section" id="home">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-content">
+            <span class="hero-badge">JOUW BUURTCAFÉ</span>
+            <h1 class="hero-title">Koffie die je dag beter maakt.</h1>
+            <p class="hero-subtitle">Goede koffie, iets lekkers en alle ruimte om even te blijven.</p>
+
+            <div class="hero-actions">
+              <a href="#menu" class="btn btn-primary">Bekijk het menu</a>
+              <a href="#over-ons" class="btn btn-secondary">Onze plek</a>
+            </div>
+
+            <p class="hero-features">Rustig studeren &bull; bijpraten &bull; iets nieuws proeven</p>
+          </div>
+
+          <div class="hero-media">
+            <img
+              src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1100&q=85"
+              alt="Kopje cappuccino met latte art op een houten tafel"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="favorites-section" id="menu">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">VERS GEZET</span>
+          <h2 class="section-title">Favorieten uit de bar</h2>
+          <p class="section-subtitle">Van vertrouwde klassiekers tot een nieuwe smaak om te ontdekken.</p>
+        </div>
+
+        <div class="favorites-grid">
+          <article class="drink-card">
+            <div class="drink-media">
+              <img
+                src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=800&q=85"
+                alt="Flat white met latte art"
+              >
+            </div>
+            <div class="drink-body">
+              <span class="drink-badge">BARISTA FAVORIET</span>
+              <div class="drink-header">
+                <h3 class="drink-name">Flat white</h3>
+                <span class="drink-price">&euro; 3,80</span>
+              </div>
+              <p class="drink-desc">Dubbele espresso, zachte microschuim en een volle smaak.</p>
+            </div>
+          </article>
+
+          <article class="drink-card">
+            <div class="drink-media">
+              <img
+                src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=85"
+                alt="Iced oat latte in een hoog glas"
+              >
+            </div>
+            <div class="drink-body">
+              <span class="drink-badge">KOUD &amp; ROMIG</span>
+              <div class="drink-header">
+                <h3 class="drink-name">Iced oat latte</h3>
+                <span class="drink-price">&euro; 4,90</span>
+              </div>
+              <p class="drink-desc">Dubbele espresso, romige haver en een frisse ijsbite.</p>
+            </div>
+          </article>
+
+          <article class="drink-card">
+            <div class="drink-media">
+              <img
+                src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=800&q=85"
+                alt="Matcha latte in een witte kop"
+              >
+            </div>
+            <div class="drink-body">
+              <span class="drink-badge">NIEUW</span>
+              <div class="drink-header">
+                <h3 class="drink-name">Matcha latte</h3>
+                <span class="drink-price">&euro; 4,60</span>
+              </div>
+              <p class="drink-desc">Japanse groene thee, rustig opgeklopt met melk.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="over-ons">
+      <div class="container">
+        <div class="about-card">
+          <div class="about-media">
+            <img
+              src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1000&q=85"
+              alt="Interieur van Coffee Corner met houten tafels en planten"
+            >
+          </div>
+          <div class="about-content">
+            <span class="section-eyebrow">EEN PLEK VOOR IEDEREEN</span>
+            <h2 class="section-title">Blijf gerust nog even.</h2>
+            <p class="about-text">Een warme buurtplek voor een goede kop, een rustig studie-uurtje of een lange lunch met vrienden.</p>
+
+            <div class="amenity-tags">
+              <span class="amenity-tag">Gratis wifi</span>
+              <span class="amenity-tag">Stopcontacten</span>
+            </div>
+
+            <a href="#contact" class="btn btn-outline">Meer over ons &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-section" id="contact">
+      <div class="container">
+        <div class="info-grid">
+          <div class="hours-card">
+            <h3 class="hours-title">Wanneer schuif je aan?</h3>
+            <ul class="hours-list">
+              <li class="hours-row">
+                <span class="hours-days">Ma - vr</span>
+                <span class="hours-time">07:00 - 18:00</span>
+              </li>
+              <li class="hours-row">
+                <span class="hours-days">Za - zo</span>
+                <span class="hours-time">08:00 - 16:00</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="visit-card">
+            <span class="section-eyebrow">MEER DAN KOFFIE</span>
+            <h2 class="visit-title">Een fijn plekje wacht op je.</h2>
+            <p class="visit-text">Neem je laptop mee of schuif aan met vrienden.</p>
+            <a href="#home" class="btn btn-primary">Plan je bezoek &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-title">COFFEE CORNER</span>
+        <p class="footer-tagline">Koffie, gebak en een plek om even te landen.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigatie">
+        <a href="#home" class="footer-link">Home</a>
+        <a href="#menu" class="footer-link">Menu</a>
+        <a href="#over-ons" class="footer-link">Over ons</a>
+        <a href="#contact" class="footer-link">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
