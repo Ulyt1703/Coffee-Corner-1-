@@ -28,6 +28,10 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+main section[id] {
+  scroll-margin-top: 110px;
+}
+
 .container {
   max-width: 1260px;
   margin: 0 auto;
@@ -35,10 +39,17 @@ body {
 }
 
 .header {
-  padding: 26px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 14px 0;
+  background: rgba(255, 255, 255, .97);
+  box-shadow: 0 4px 18px rgba(36, 25, 19, .08);
+  backdrop-filter: blur(12px);
 }
 
 .header-inner {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -272,6 +283,12 @@ body {
   }
 }
 
+@media (min-width: 641px) and (max-width: 1100px) {
+  .header-inner { gap: 18px; }
+  .nav { gap: 18px; }
+  .opening-status-wrap { margin-left: 0; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .opening-status.is-open .opening-status-dot,
   .opening-status.is-closed .opening-status-dot {
@@ -424,13 +441,23 @@ body {
 }
 
 @media (max-width: 640px) {
+  .header { padding: 10px 0; }
+  .header-inner { gap: 8px; }
+  .logo { gap: 8px; }
+  .logo__coffee-corner { width: 42px; }
+  .logo-title { font-size: 12px; }
+  .logo-tagline { font-size: 7px; }
   .menu-toggle {
     display: flex;
+    order: 3;
+    margin-left: 0;
   }
+
+  .opening-status-wrap { order: 2; margin-left: auto; }
 
   .nav {
     position: absolute;
-    top: 82px;
+    top: calc(100% + 8px);
     left: 24px;
     right: 24px;
     background-color: var(--bg-page);
@@ -446,6 +473,8 @@ body {
     transform: translateY(-8px);
     transition: opacity 0.2s ease, transform 0.2s ease;
     z-index: 50;
+    max-height: calc(100vh - 90px);
+    overflow-y: auto;
   }
 
   .nav.open {

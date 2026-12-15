@@ -13,26 +13,7 @@
   <link rel="stylesheet" href="./over-ons.css">
 </head>
 <body>
-  <header class="header">
-    <div class="container header-inner">
-      <a href="./index.html#home" class="logo" aria-label="Coffee Corner - homepagina">
-        <img class="logo__coffee-corner" src="./img/logo-coffee-corner.png" alt="">
-        <span class="logo-text">
-          <span class="logo-title">COFFEE CORNER</span>
-          <span class="logo-tagline">KOFFIE &bull; GEBAK &bull; ONTMOETEN</span>
-        </span>
-      </a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Menu openen" aria-expanded="false" aria-controls="mainNav">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="nav" id="mainNav" aria-label="Hoofdnavigatie">
-        <a href="./index.html#home" class="nav-link">Home</a>
-        <a href="./HTML/menu.html" class="nav-link">Menu</a>
-        <a href="./over-ons.html" class="nav-link active" aria-current="page">Over ons</a>
-        <a href="./contact.html" class="nav-link">Contact</a>
-      </nav>
-    </div>
-  </header>
+  <div data-site-header></div>
 
   <main>
     <section class="story-hero" aria-labelledby="story-title">
@@ -116,6 +97,7 @@
       </nav>
     </div>
   </footer>
+  <script src="./header.js"></script>
   <script src="./i18n.js"></script>
   <script src="./opening-status.js"></script>
   <script src="./script.js"></script>
