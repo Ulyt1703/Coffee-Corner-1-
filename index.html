@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="nl">
+<html lang="nl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,7 +12,30 @@
   <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-  <div data-site-header></div>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#homehome" class="logo" aria-label="Coffee Corner - homepagina">
+        <img class="logo__coffee-corner" src="./img/logo-coffee-corner.png" alt="Coffee Corner logo">
+        <span class="logo-text">
+          <span class="logo-title">COFFEE CORNER</span>
+          <span class="logo-tagline">KOFFIE &bull; GEBAK &bull; ONTMOETEN</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu openen" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="mainNav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="./HTML/menu.html" class="nav-link">Menu</a>
+        <a href="./over-ons.html" class="nav-link">Over ons</a>
+        <a href="./contact.html" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
 
   <main>
     <section class="hero-section" id="home">
