@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu — Coffee Corner</title>
+    <link rel="icon" type="image/png" href="../img/logo-coffee-corner.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../CSS/menu.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a href="../index.html" class="logo">
+                <img class="logo__coffee-corner" src="../img/logo-coffee-corner.png" alt="Coffee Corner logo">
+                <span class="logo-text">
+                    <span class="logo-title">COFFEE CORNER</span>
+                    <span class="logo-tagline">KOFFIE &bull; GEBAK &bull; ONTMOETEN</span>
+                </span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu openen" aria-expanded="false"
+                aria-controls="mainNav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav" id="mainNav">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="menu.html" class="nav-link active" aria-current="page">Menu</a>
+                <a href="../index.html#over-ons" class="nav-link">Over ons</a>
+                <a href="../index.html#contact" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="menu-hero">
+            <div class="container">
+                <span class="section-eyebrow">DE KAART</span>
+                <h1 class="menu-page-title">Vind je nieuwe favoriet</h1>
+                <p class="section-subtitle">Klassiekers, frisse koude koffies en iets lekkers erbij.</p>
+
+                <div class="filter-bar" role="tablist" aria-label="Menu categorieën">
+                    <button type="button" class="filter-btn active" role="tab" aria-selected="true"
+                        data-filter="koffie">Koffie</button>
+                    <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="koud">Koud
+                        &amp; fris</button>
+                    <button type="button" class="filter-btn" role="tab" aria-selected="false"
+                        data-filter="thee">Thee</button>
+                    <button type="button" class="filter-btn" role="tab" aria-selected="false"
+                        data-filter="gebak">Gebak</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu-drinks-section" id="drinksSection">
+            <div class="container">
+                <h2 class="menu-group-title" id="drinksGroupTitle">Koffie &amp; specials</h2>
+
+                <div class="menu-grid-four">
+                    <article class="drink-card" data-categories="koffie">
+                        <div class="drink-media">
+                            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=800&q=85"
+                                alt="Cappuccino met romig melkschuim" loading="lazy">
+                        </div>
+                        <div class="drink-body">
+                            <span class="drink-badge">KLASSIEKER</span>
+                            <div class="drink-header">
+                                <h3 class="drink-name">Cappuccino</h3>
+                                <span class="drink-price">&euro; 3,60</span>
+                            </div>
+                            <p class="drink-desc">Dubbele espresso met romig, fluweelzacht melkschuim.</p>
+                        </div>
+                    </article>
+
+                    <article class="drink-card" data-categories="koffie koud">
+                        <div class="drink-media">
+                            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=85"
+                                alt="Iced oat latte met ijsblokjes" loading="lazy">
+                        </div>
+                        <div class="drink-body">
+                            <span class="drink-badge">SEIZOENSFAVORIET</span>
+                            <div class="drink-header">
+                                <h3 class="drink-name">Iced oat latte</h3>
+                                <span class="drink-price">&euro; 4,90</span>
+                            </div>
+                            <p class="drink-desc">Espresso, haverdrink en ijs. Fris, zacht en net even anders.</p>
+                        </div>
+                    </article>
+
+                    <article class="drink-card" data-categories="koffie koud thee">
+                        <div class="drink-media">
+                            <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=800&q=85"
+                                alt="Matcha latte in een keramieken kop" loading="lazy">
+                        </div>
+                        <div class="drink-body">
+                            <span class="drink-badge">NIEUW</span>
+                            <div class="drink-header">
+                                <h3 class="drink-name">Matcha latte</h3>
+                                <span class="drink-price">&euro; 4,60</span>
+                            </div>
+                            <p class="drink-desc">Japanse matcha met melk naar keuze, warm of iced.</p>
+                        </div>
+                    </article>
+
+                    <article class="drink-card" data-categories="koffie">
+                        <div class="drink-media">
+                            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=85"
+                                alt="Flat white op een houten tafel" loading="lazy">
+                        </div>
+                        <div class="drink-body">
+                            <span class="drink-badge">BARISTA FAVORIET</span>
+                            <div class="drink-header">
+                                <h3 class="drink-name">Flat white</h3>
+                                <span class="drink-price">&euro; 3,80</span>
+                            </div>
+                            <p class="drink-desc">Twee shots espresso met een dun laagje microschuim.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="bakery-section" id="bakerySection">
+            <div class="container">
+                <div class="bakery-box">
+                    <div class="bakery-header">
+                        <span class="section-eyebrow">VERS UIT DE OVEN</span>
+                        <h2 class="section-title">Gebak &amp; lekkers</h2>
+                        <p class="section-subtitle">Elke ochtend vers gebakken. Vraag ons gerust naar vegan opties.</p>
+                    </div>
+
+                    <div class="bakery-grid">
+                        <article class="bakery-card">
+                            <div class="bakery-media">
+                                <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=1000&q=85"
+                                    alt="Vers gebakken kaneelrol met vanilleglazuur" loading="lazy">
+                            </div>
+                            <div class="bakery-body">
+                                <span class="drink-badge">HUISGEMAAKT</span>
+                                <div class="drink-header">
+                                    <h3 class="drink-name">Kaneelrol</h3>
+                                    <span class="drink-price">&euro; 3,80</span>
+                                </div>
+                                <p class="drink-desc">Luchtig deeg, warme kaneel en zachte vanilleglazuur.</p>
+                            </div>
+                        </article>
+
+                        <article class="bakery-card">
+                            <div class="bakery-media">
+                                <img src="https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=1000&q=85"
+                                    alt="Citroen-maanzaadcake met glazuur" loading="lazy">
+                            </div>
+                            <div class="bakery-body">
+                                <div class="drink-header">
+                                    <h3 class="drink-name">Citroen-maanzaadcake</h3>
+                                    <span class="drink-price">&euro; 3,60</span>
+                                </div>
+                                <p class="drink-desc">Fris, licht en heerlijk bij een cappuccino.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu-note-section">
+            <div class="container">
+                <div class="menu-note-box">
+                    <span class="note-badge">GOED OM TE WETEN</span>
+                    <p class="note-text">Plantaardige melk? We hebben haver, soja en amandel.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="footer-title">COFFEE CORNER</span>
+                <p class="footer-tagline">Koffie, gebak en een plek om even te landen.</p>
+            </div>
+
+            <nav class="footer-nav" aria-label="Footer navigatie">
+                <a href="../index.html" class="footer-link">Home</a>
+                <a href="menu.html" class="footer-link" aria-current="page">Menu</a>
+                <a href="../index.html#over-ons" class="footer-link">Over ons</a>
+                <a href="../index.html#contact" class="footer-link">Contact</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="../JavaScript/menu.js"></script>
+</body>
+
+</html>

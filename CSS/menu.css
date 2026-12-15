@@ -1,0 +1,173 @@
+.menu-hero {
+    padding: 20px 0 28px;
+}
+
+.menu-page-title {
+    font-family: var(--font-serif);
+    font-size: clamp(32px, 3.6vw, 44px);
+    font-weight: 700;
+    color: var(--text-dark);
+    line-height: 1.15;
+}
+
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.filter-btn {
+    appearance: none;
+    border: 1px solid var(--border-subtle);
+    background-color: var(--bg-page);
+    color: var(--text-dark);
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 9px 18px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.filter-btn:hover {
+    border-color: var(--bg-hero);
+}
+
+.filter-btn.active {
+    background-color: var(--bg-hero);
+    border-color: var(--bg-hero);
+    color: var(--text-light);
+}
+
+.menu-drinks-section {
+    padding: 8px 0 36px;
+}
+
+.menu-group-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+}
+
+.menu-grid-four {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.menu-grid-four .drink-media img {
+    height: 170px;
+}
+
+.menu-grid-four .drink-body {
+    padding: 18px 20px 22px;
+}
+
+.bakery-section {
+    padding: 8px 0 28px;
+}
+
+.bakery-box {
+    background-color: var(--bg-sand);
+    border-radius: 24px;
+    padding: 36px;
+}
+
+.bakery-header {
+    margin-bottom: 24px;
+}
+
+.bakery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.bakery-card {
+    background-color: var(--bg-page);
+    border-radius: 18px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bakery-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(36, 25, 19, 0.06);
+}
+
+.bakery-media img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.bakery-body {
+    padding: 20px 24px 24px;
+}
+
+.menu-note-section {
+    padding: 0 0 60px;
+}
+
+.menu-note-box {
+    background-color: var(--bg-page);
+    border: 1px solid var(--border-subtle);
+    border-radius: 16px;
+    padding: 16px 22px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.note-badge {
+    display: inline-block;
+    background-color: var(--bg-pill);
+    color: var(--accent);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    padding: 5px 11px;
+    border-radius: 999px;
+}
+
+.note-text {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.is-hidden {
+    display: none !important;
+}
+
+@media (max-width: 1100px) {
+    .menu-grid-four {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .bakery-box {
+        padding: 26px 20px;
+    }
+
+    .bakery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bakery-media img {
+        height: 200px;
+    }
+}
+
+@media (max-width: 540px) {
+    .menu-grid-four {
+        grid-template-columns: 1fr;
+    }
+}
