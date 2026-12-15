@@ -1,0 +1,235 @@
+/* Page-specific layout for the standalone About page. Shared brand styles live in style.css. */
+.story-hero {
+  padding: 8px 0 28px;
+}
+
+.story-hero-inner {
+  display: grid;
+  grid-template-columns: 1fr 1.08fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.story-copy {
+  padding-left: 8px;
+}
+
+.story-copy .section-eyebrow,
+.welcome-copy .section-eyebrow,
+.ways-heading .section-eyebrow {
+  margin-bottom: 8px;
+}
+
+.story-title,
+.welcome-title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  color: var(--text-dark);
+  line-height: 1.18;
+}
+
+.story-title {
+  font-size: clamp(28px, 3vw, 38px);
+  max-width: 520px;
+  margin-bottom: 12px;
+}
+
+.story-copy p,
+.welcome-copy p {
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.65;
+  max-width: 520px;
+}
+
+.story-hero-media img {
+  display: block;
+  width: 100%;
+  height: 330px;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.welcome-section {
+  padding: 0 0 26px;
+}
+
+.welcome-card {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  align-items: center;
+  gap: 36px;
+  padding: 28px 30px;
+  background: var(--bg-sand);
+  border-radius: 20px;
+}
+
+.welcome-title {
+  font-size: clamp(23px, 2.4vw, 30px);
+  margin-bottom: 8px;
+}
+
+.welcome-media img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.ways-section {
+  padding: 0 0 28px;
+}
+
+.ways-heading {
+  margin-bottom: 16px;
+}
+
+.ways-heading .section-title {
+  font-size: clamp(25px, 2.8vw, 32px);
+}
+
+.ways-heading .section-subtitle {
+  margin-top: 6px;
+}
+
+.ways-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.way-card {
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 15px 17px 17px;
+}
+
+.way-number {
+  display: block;
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  margin-bottom: 5px;
+}
+
+.way-card h3 {
+  color: var(--text-dark);
+  font-size: 15px;
+  line-height: 1.3;
+  margin-bottom: 5px;
+}
+
+.way-card p {
+  color: var(--text-muted);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.visit-section {
+  padding: 0 0 30px;
+}
+
+.visit-panel {
+  background: var(--bg-hero);
+  border-radius: 18px;
+  padding: 25px 28px;
+  color: var(--text-light);
+}
+
+.visit-eyebrow {
+  color: var(--text-badge);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .08em;
+}
+
+.visit-panel h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(22px, 2.4vw, 28px);
+  line-height: 1.2;
+  margin: 5px 0 6px;
+}
+
+.visit-panel p {
+  color: var(--text-hero-sub);
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+
+.visit-panel .btn {
+  padding: 10px 16px;
+  font-size: 12px;
+  gap: 6px;
+}
+
+@media (max-width: 960px) {
+  .story-hero-inner {
+    gap: 28px;
+  }
+
+  .story-hero-media img {
+    height: 280px;
+  }
+
+  .welcome-card {
+    gap: 24px;
+    padding: 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .story-hero {
+    padding-top: 4px;
+    padding-bottom: 22px;
+  }
+
+  .story-hero-inner,
+  .welcome-card {
+    grid-template-columns: 1fr;
+  }
+
+  .story-copy {
+    padding-left: 0;
+  }
+
+  .story-title {
+    font-size: 30px;
+  }
+
+  .story-hero-media img {
+    height: 230px;
+  }
+
+  .welcome-section {
+    padding-bottom: 24px;
+  }
+
+  .welcome-card {
+    padding: 22px 18px;
+    gap: 16px;
+    border-radius: 18px;
+  }
+
+  .welcome-media img {
+    height: 190px;
+  }
+
+  .ways-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .way-card {
+    padding: 15px 16px;
+  }
+
+  .visit-panel {
+    padding: 23px 20px;
+  }
+
+  .visit-panel .btn {
+    width: auto;
+  }
+}

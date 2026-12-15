@@ -3,28 +3,19 @@ let menuToggle = document.getElementById('menuToggle');
 let mainNav = document.getElementById('mainNav');
 let sections = document.querySelectorAll('section[id]');
 
-function setActiveLink(id) {
-  let targetId = id;
-  if (id === 'favorieten') {
-    targetId = 'home';
-  }
+  const setActiveLink = (id) => {
+    navLinks.forEach((link) => {
+      const href = link.getAttribute('href');
+      const isAnchorMatch = href === `#${id}`;
+      const isCurrentPage = !href.startsWith('#') && new URL(link.href, window.location.href).pathname === window.location.pathname;
+      const isMatch = isAnchorMatch || isCurrentPage;
+      link.classList.toggle('active', isMatch);
+    });
+  };
 
-  for (let i = 0; i < navLinks.length; i++) {
-    let link = navLinks[i];
-    if (link.getAttribute('href') === '#' + targetId) {
-      link.classList.add('active');
-    } else {
-      link.classList.remove('active');
-    }
-  }
-}
-
-for (let i = 0; i < navLinks.length; i++) {
-  navLinks[i].addEventListener('click', function () {
-    let href = this.getAttribute('href');
-
-    if (href.startsWith('#')) {
-      let targetId = href.replace('#', '');
+  navLinks.forEach((link) => {
+    link.addEventListener('click', () => {
+      const targetId = link.getAttribute('href').replace('#', '');
       setActiveLink(targetId);
     }
 
@@ -57,9 +48,12 @@ if (menuToggle && mainNav) {
 window.addEventListener('scroll', function () {
   let currentSection = 'home';
 
-  for (let i = 0; i < sections.length; i++) {
-    let section = sections[i];
-    let sectionTop = section.offsetTop - 160;
+  window.addEventListener('scroll', () => {
+    // Pages without in-page navigation sections (such as over-ons.html) keep
+    // their explicitly selected navigation item while scrolling.
+    if (sections.length === 0) return;
+
+    let currentSectionId = 'home';
 
     if (window.scrollY >= sectionTop) {
       currentSection = section.getAttribute('id');
