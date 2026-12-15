@@ -52,18 +52,8 @@ body {
   color: inherit;
 }
 
-.logo-icon {
-  width: 36px;
-  height: 36px;
-  border-radius: 10px;
-  background-color: var(--accent);
-  color: var(--text-light);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 700;
-  font-size: 16px;
-  flex-shrink: 0;
+.logo__coffee-corner{
+  width: 50px;
 }
 
 .logo-text {
