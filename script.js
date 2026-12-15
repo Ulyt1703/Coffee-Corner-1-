@@ -17,14 +17,13 @@ let sections = document.querySelectorAll('section[id]');
     link.addEventListener('click', () => {
       const targetId = link.getAttribute('href').replace('#', '');
       setActiveLink(targetId);
-    }
+    })
 
     if (mainNav.classList.contains('open')) {
       mainNav.classList.remove('open');
       menuToggle.setAttribute('aria-expanded', 'false');
     }
   });
-}
 
 if (menuToggle && mainNav) {
   menuToggle.addEventListener('click', function () {
@@ -58,7 +57,7 @@ window.addEventListener('scroll', function () {
     if (window.scrollY >= sectionTop) {
       currentSection = section.getAttribute('id');
     }
-  }
+  })
 
-  setActiveLink(currentSection);
+  setActiveLink(currentSection)
 });
