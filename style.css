@@ -112,6 +112,173 @@ body {
   border-radius: 2px;
 }
 
+.language-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-left: 2px;
+  white-space: nowrap;
+}
+
+.language-choice {
+  border: 0;
+  padding: 5px 1px;
+  background: transparent;
+  color: var(--text-muted);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.language-choice:hover,
+.language-choice.selected {
+  color: var(--accent);
+}
+
+.language-divider {
+  color: #c9bdb4;
+  font-size: 12px;
+}
+
+.opening-status-wrap {
+  position: relative;
+  flex: 0 0 auto;
+  margin-left: 18px;
+  z-index: 60;
+}
+
+.opening-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--border-subtle, #e9e0d8);
+  border-radius: 999px;
+  padding: 8px 11px;
+  background: #fff;
+  color: var(--text-dark);
+  font: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: box-shadow .2s ease, transform .2s ease;
+}
+
+.opening-status:hover,
+.opening-status:focus-visible {
+  box-shadow: 0 4px 14px rgba(36, 25, 19, .10);
+  outline: none;
+}
+
+.opening-status:active {
+  transform: scale(.98);
+}
+
+.opening-status-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex: 0 0 9px;
+}
+
+.opening-status.is-open .opening-status-dot {
+  background: #2f9b5b;
+  box-shadow: 0 0 0 3px rgba(47, 155, 91, .12), 0 0 10px rgba(47, 155, 91, .5);
+  animation: opening-pulse-green 2s ease-in-out infinite;
+}
+
+.opening-status.is-closed .opening-status-dot {
+  background: #c34b43;
+  box-shadow: 0 0 0 3px rgba(195, 75, 67, .10), 0 0 8px rgba(195, 75, 67, .38);
+  animation: opening-pulse-red 2s ease-in-out infinite;
+}
+
+@keyframes opening-pulse-green {
+  50% { box-shadow: 0 0 0 5px rgba(47, 155, 91, .04), 0 0 13px rgba(47, 155, 91, .65); }
+}
+
+@keyframes opening-pulse-red {
+  50% { box-shadow: 0 0 0 5px rgba(195, 75, 67, .03), 0 0 12px rgba(195, 75, 67, .52); }
+}
+
+.opening-hours-popover {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: 250px;
+  padding: 17px 18px;
+  border: 1px solid var(--border-subtle, #e9e0d8);
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 16px 38px rgba(36, 25, 19, .16);
+}
+
+.opening-hours-popover[hidden] {
+  display: none;
+}
+
+.opening-hours-title {
+  margin-bottom: 10px;
+  color: var(--text-dark);
+  font-family: var(--font-serif);
+  font-size: 17px;
+}
+
+.opening-hours-list {
+  display: grid;
+  gap: 6px;
+}
+
+.opening-hours-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--text-muted);
+  font-size: 11px;
+}
+
+.opening-hours-row dd {
+  color: var(--text-dark);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.opening-hours-row.is-today dt,
+.opening-hours-row.is-today dd {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.opening-hours-note {
+  margin-top: 11px;
+  color: var(--text-muted);
+  font-size: 9px;
+  line-height: 1.4;
+}
+
+@media (max-width: 760px) {
+  .nav {
+    gap: 16px;
+  }
+
+  .opening-status-wrap {
+    margin-left: auto;
+  }
+
+  .opening-status {
+    padding: 7px 9px;
+    font-size: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .opening-status.is-open .opening-status-dot,
+  .opening-status.is-closed .opening-status-dot {
+    animation: none;
+  }
+}
+
 .menu-toggle {
   display: none;
   flex-direction: column;
@@ -285,6 +452,10 @@ body {
     opacity: 1;
     pointer-events: auto;
     transform: translateY(0);
+  }
+
+  .language-switcher {
+    margin: 0;
   }
 
   .hero-card {

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Neem contact op met Coffee Corner of vraag een tafel aan in Eindhoven.">
+  <title>Contact &amp; reserveren | Coffee Corner</title>
+  <link rel="icon" type="image/png" href="./img/logo-coffee-corner.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./contact.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="./index.html#home" class="logo" aria-label="Coffee Corner - homepagina">
+        <img class="logo__coffee-corner" src="./img/logo-coffee-corner.png" alt="">
+        <span class="logo-text">
+          <span class="logo-title">COFFEE CORNER</span>
+          <span class="logo-tagline">KOFFIE &bull; GEBAK &bull; ONTMOETEN</span>
+        </span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu openen" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="mainNav" aria-label="Hoofdnavigatie">
+        <a href="./index.html#home" class="nav-link">Home</a>
+        <a href="./HTML/menu.html" class="nav-link">Menu</a>
+        <a href="./over-ons.html" class="nav-link">Over ons</a>
+        <a href="./contact.html" class="nav-link active" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-intro" aria-labelledby="contact-title">
+      <div class="container">
+        <span class="section-eyebrow">WE HELPEN JE GRAAG</span>
+        <h1 class="section-title" id="contact-title">Kom langs of stuur ons een bericht</h1>
+        <p class="section-subtitle">Vraag iets over de kaart, je bezoek of een bestelling. We denken graag met je mee.</p>
+      </div>
+    </section>
+
+    <section class="contact-main" aria-label="Contactgegevens en bericht sturen">
+      <div class="container contact-grid">
+        <div class="contact-details">
+          <section class="contact-card address-card" aria-labelledby="address-title">
+            <h2 id="address-title">Zo vind je ons</h2>
+            <span class="detail-label">IN DE BUURT</span>
+            <p class="detail-copy">Een warme koffiebar om de hoek. Loop gerust even binnen.</p>
+            <span class="detail-label">MAIL ONS</span>
+            <a class="detail-link" data-contact-email href="mailto:hallo@coffeecorner.nl">hallo@coffeecorner.nl</a>
+            <span class="detail-label">BEL ONS</span>
+            <a class="detail-link" data-contact-phone href="tel:+31401234567">040 123 45 67</a>
+            <p class="demo-note">Contactgegevens en locatie zijn demo-gegevens en moeten vóór publicatie worden bevestigd.</p>
+          </section>
+          <section class="contact-card hours-card-contact" aria-labelledby="hours-title">
+            <h2 id="hours-title">Openingstijden</h2>
+            <dl class="hours-list-contact" data-opening-hours-list></dl>
+          </section>
+        </div>
+
+        <section class="contact-card message-card" aria-labelledby="message-title">
+          <h2 id="message-title">Stuur een bericht</h2>
+          <p class="form-intro">We reageren zo snel mogelijk, meestal dezelfde werkdag.</p>
+          <form id="contactForm">
+            <label for="contactName">Naam</label>
+            <input id="contactName" name="name" type="text" autocomplete="name" placeholder="Hoe mogen we je noemen?" required>
+            <label for="contactEmail">E-mailadres</label>
+            <input id="contactEmail" name="email" type="email" autocomplete="email" placeholder="jij@voorbeeld.nl" required>
+            <label for="contactSubject">Onderwerp</label>
+            <input id="contactSubject" name="subject" type="text" placeholder="Waar gaat je bericht over?" required>
+            <label for="contactMessage">Bericht</label>
+            <textarea id="contactMessage" name="message" rows="4" placeholder="Waar kunnen we mee helpen?" required></textarea>
+            <button class="btn btn-primary" type="submit">Verstuur bericht <span aria-hidden="true">&rarr;</span></button>
+            <p class="form-status" id="contactStatus" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+      </div>
+    </section>
+
+    <section class="map-section" aria-labelledby="map-title">
+      <div class="container map-layout">
+        <div class="map-copy">
+          <span class="section-eyebrow">CENTRAAL IN EINDHOVEN</span>
+          <h2 class="section-title" id="map-title">Je vindt ons in het hart van de stad</h2>
+          <p class="address-display" data-location-address>Markt 12, 5611 EB Eindhoven</p>
+          <p class="demo-note">Voorgestelde demo-locatie. Het adres is nog niet door Coffee Corner bevestigd.</p>
+          <a class="btn btn-outline" data-directions href="https://www.google.com/maps/dir/?api=1&amp;destination=Markt%2012%2C%205611%20EB%20Eindhoven" target="_blank" rel="noopener noreferrer">Route bekijken <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <div class="map-frame-wrap">
+          <iframe title="Kaart met de voorgestelde Coffee Corner-locatie in Eindhoven" data-map
+            src="https://www.google.com/maps?q=Markt%2012%2C%205611%20EB%20Eindhoven&amp;output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="reservation-section" aria-labelledby="reservation-title">
+      <div class="container reservation-layout">
+        <div class="reservation-copy">
+          <span class="section-eyebrow">SAMEN AAN TAFEL</span>
+          <h2 class="section-title" id="reservation-title">Reserveer je moment</h2>
+          <p class="section-subtitle">Kies een datum en tijd die je uitkomt. We laten je weten of de tafel beschikbaar is.</p>
+          <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Gezellige koffiebar met houten tafels en warme verlichting" loading="lazy">
+        </div>
+        <section class="reservation-card" aria-label="Tafel aanvragen">
+          <form id="reservationForm" novalidate>
+            <div class="reservation-fields">
+              <div class="field-group">
+                <label for="reservationName">Naam</label>
+                <input id="reservationName" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field-group">
+                <label for="reservationEmail">E-mailadres</label>
+                <input id="reservationEmail" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="field-group">
+                <label for="reservationPhone">Telefoonnummer</label>
+                <input id="reservationPhone" name="phone" type="tel" autocomplete="tel" required>
+              </div>
+              <div class="field-group">
+                <label for="guestCount">Aantal gasten</label>
+                <select id="guestCount" name="guests" required>
+                  <option value="" selected disabled>Kies aantal</option>
+                  <option value="1">1 persoon</option><option value="2">2 personen</option>
+                  <option value="3">3 personen</option><option value="4">4 personen</option>
+                  <option value="5">5 personen</option><option value="6">6 personen</option>
+                  <option value="7">7 personen</option><option value="8">8 personen</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label for="reservationDate">Datum</label>
+                <input id="reservationDate" name="date" type="date" required>
+              </div>
+              <div class="field-group">
+                <label for="reservationTime">Beschikbare tijd</label>
+                <select id="reservationTime" name="time" required disabled>
+                  <option value="">Kies eerst een datum</option>
+                </select>
+                <small class="field-help" id="timeHelp">Selecteer een datum om de tijden te bekijken.</small>
+              </div>
+              <div class="field-group field-full">
+                <label for="reservationNotes">Bijzonderheden <span>(optioneel)</span></label>
+                <textarea id="reservationNotes" name="notes" rows="3" placeholder="Bijvoorbeeld een kinderstoel of dieetwens"></textarea>
+              </div>
+            </div>
+            <button class="btn btn-primary reservation-submit" type="submit">Reserveer een tafel <span aria-hidden="true">&rarr;</span></button>
+            <p class="reservation-disclaimer">Je aanvraag is pas definitief nadat Coffee Corner de beschikbaarheid heeft bevestigd.</p>
+            <p class="form-status" id="reservationStatus" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-title">COFFEE CORNER</span>
+        <p class="footer-tagline">Koffie, gebak en een plek om even te landen.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigatie">
+        <a href="./index.html#home" class="footer-link">Home</a>
+        <a href="./HTML/menu.html" class="footer-link">Menu</a>
+        <a href="./over-ons.html" class="footer-link">Over ons</a>
+        <a href="./contact.html" class="footer-link" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="./i18n.js"></script>
+  <script src="./opening-status.js"></script>
+  <script src="./script.js"></script>
+  <script src="./contact.js"></script>
+</body>
+</html>

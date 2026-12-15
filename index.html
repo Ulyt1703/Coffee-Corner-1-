@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Coffee Corner | Koffie, gebak &amp; ontmoeten</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="icon" type="image/png" href="./img/logo-coffee-corner.png">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,7 +13,7 @@
 <body>
   <header class="header">
     <div class="container header-inner">
-      <a href="#" class="logo">
+      <a href="#home" class="logo" aria-label="Coffee Corner - homepagina">
         <img class="logo__coffee-corner" src="./img/logo-coffee-corner.png" alt="">
         <span class="logo-text">
           <span class="logo-title">COFFEE CORNER</span>
@@ -30,8 +30,8 @@
       <nav class="nav" id="mainNav">
         <a href="#home" class="nav-link active">Home</a>
         <a href="#menu" class="nav-link">Menu</a>
-        <a href="#over-ons" class="nav-link">Over ons</a>
-        <a href="#contact" class="nav-link">Contact</a>
+        <a href="./over-ons.html" class="nav-link">Over ons</a>
+        <a href="./contact.html" class="nav-link">Contact</a>
       </nav>
     </div>
   </header>
@@ -156,16 +156,7 @@
         <div class="info-grid">
           <div class="hours-card">
             <h3 class="hours-title">Wanneer schuif je aan?</h3>
-            <ul class="hours-list">
-              <li class="hours-row">
-                <span class="hours-days">Ma - vr</span>
-                <span class="hours-time">07:00 - 18:00</span>
-              </li>
-              <li class="hours-row">
-                <span class="hours-days">Za - zo</span>
-                <span class="hours-time">08:00 - 16:00</span>
-              </li>
-            </ul>
+            <ul class="hours-list" data-opening-hours-list></ul>
           </div>
 
           <div class="visit-card">
@@ -189,12 +180,14 @@
       <nav class="footer-nav" aria-label="Footer navigatie">
         <a href="#home" class="footer-link">Home</a>
         <a href="#menu" class="footer-link">Menu</a>
-        <a href="#over-ons" class="footer-link">Over ons</a>
-        <a href="#contact" class="footer-link">Contact</a>
+        <a href="./over-ons.html" class="footer-link">Over ons</a>
+        <a href="./contact.html" class="footer-link">Contact</a>
       </nav>
     </div>
   </footer>
 
+  <script src="./i18n.js"></script>
+  <script src="./opening-status.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
