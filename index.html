@@ -11,30 +11,7 @@
   <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-  <header class="header">
-    <div class="container header-inner">
-      <a href="#home" class="logo" aria-label="Coffee Corner - homepagina">
-        <img class="logo__coffee-corner" src="./img/logo-coffee-corner.png" alt="Coffee Corner logo">
-        <span class="logo-text">
-          <span class="logo-title">COFFEE CORNER</span>
-          <span class="logo-tagline">KOFFIE &bull; GEBAK &bull; ONTMOETEN</span>
-        </span>
-      </a>
-
-      <button class="menu-toggle" id="menuToggle" aria-label="Menu openen" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
-      <nav class="nav" id="mainNav">
-        <a href="#home" class="nav-link active">Home</a>
-        <a href="./HTML/menu.html" class="nav-link">Menu</a>
-        <a href="./over-ons.html" class="nav-link">Over ons</a>
-        <a href="./contact.html" class="nav-link">Contact</a>
-      </nav>
-    </div>
-  </header>
+  <div data-site-header></div>
 
   <main>
     <section class="hero-section" id="home">
@@ -154,6 +131,11 @@
     <section class="info-section" id="contact">
       <div class="container">
         <div class="info-grid">
+          <div class="hours-card">
+            <h3 class="hours-title">Wanneer schuif je aan?</h3>
+            <ul class="hours-list" data-opening-hours-list></ul>
+          </div>
+
           <div class="visit-card">
             <span class="section-eyebrow">MEER DAN KOFFIE</span>
             <h2 class="visit-title">Een fijn plekje wacht op je.</h2>
@@ -183,6 +165,7 @@
 
   <script src="./header.js"></script>
   <script src="./i18n.js"></script>
+  <script src="./opening-status.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
